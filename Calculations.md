@@ -1,6 +1,20 @@
 
 
 ```swift
+  enum CalculationValues: Double {
+        case DepreciationPerKM = 0.31
+        case FuelCostPerKM = 0.3870 //Change me! to reflect current pummp price
+        case MaintainceCostPermKM = 0.1681
+        case FinancingPerHr = 0.13
+        case InsurancePerHr = 0.57
+        case AdminCostPerHr = 0.17
+        case ProfServicesPerHr = 0.34
+        case OfficeSuppliesPerHr = 0.29
+        case TelecomCostPerHr = 0.41
+        case BankChargesPerHr = 0.14
+        case DriverLabourCostPerHr = 35
+        case HelperLaboutCostPerHr = 20
+    }
     /*
     *Hours -> Total number of hours user needs help for (default value = 1)
     * Travel time calculated using the google api maps distance matrix. (seconds / 3600 rounded to the closest two digit)
